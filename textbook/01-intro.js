@@ -14,7 +14,7 @@ LIN201.textbook([
 <ul>
 <li><span class="pg">P1</span> The chapter opens with this very question: what does it mean to "know" a language?</li>
 <li><span class="pg">P2 to 7</span> The answer comes in steps: knowledge of the sound system (<em>Nkrumah</em>, P2 and 3), of words and the arbitrary link between their form and meaning (P3 to 5), <strong>creativity</strong> (P5 and 6), and telling sentences from nonsentences (P6 and 7).</li>
-<li><span class="pg">P8</span> The summary: knowing the sounds and meanings of words plus the rules for combining them. That set of rules is the grammar, "which accounts for infinitely many possible sentences."</li>
+<li><span class="pg">P8</span> The summary: knowing the sounds and meanings of words plus "the rules for their combination—the grammar, which accounts for infinitely many possible sentences."</li>
 <li><span class="pg">P9</span> <strong>Descriptive grammar</strong>: phonology, morphology, syntax and semantics, together with the <strong>lexicon</strong>, make up <strong>linguistic competence</strong>.</li>
 </ul>` }
 ]);
