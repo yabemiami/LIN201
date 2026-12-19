@@ -166,12 +166,10 @@ LIN201.textbook([
 <li><span class="pg">P450</span> Broca's aphasia is labored and <strong>agrammatic</strong>: function words (articles, prepositions, auxiliaries) and inflections such as <em>-ed</em> and <em>-s</em> are often missing.</li>
 </ul>` },
   { slide: 's09', item: 2, pages: 'P451', html: `
-<p class="own">Your slide cites p49, from an earlier edition. In the 11th edition this patient's speech is on P451.</p>
 <ul>
 <li><span class="pg">P451</span> Patients with damage to Wernicke's area have trouble naming objects and choosing words, and produce jargon and nonsense words. This answer came from a former physician asked whether he was a doctor.</li>
 </ul>` },
   { slide: 's10', item: 2, pages: 'P450', html: `
-<p class="own">Your slide cites p48, from an earlier edition. In the 11th edition this dialogue is on P450.</p>
 <ul>
 <li><span class="pg">P450</span> The book gives this patient's halting answer about physical therapy as an example of agrammatic Broca's aphasia.</li>
 </ul>` },
@@ -213,13 +211,11 @@ LIN201.textbook([
 <li><span class="pg">P142</span> Most content words in <em>Jabberwocky</em> are not in the lexicon, yet every sentence sounds like English: the poem is <strong>uninterpretable</strong> rather than ungrammatical.</li>
 </ul>` },
   { slide: 's13', item: 7, pages: 'P23 to 26, P28', html: `
-<p class="own">Your slide cites p30 to 34, from an earlier edition. In the 11th edition the section is P23 to 26, with a summary on P28.</p>
 <ul>
 <li><span class="pg">P23</span> The <strong>Sapir-Whorf hypothesis</strong>: the structure of a language influences how its speakers perceive the world. Its strongest form is <strong>linguistic determinism</strong>.</li>
 <li><span class="pg">P24 to 26</span> Many claims of linguistic determinism have been shown to be wrong, but color studies support a weaker version: speakers tell two colors apart more easily when their language has separate words for them.</li>
 </ul>` },
   { slide: 's13', item: 8, pages: 'P78, P88, P142', html: `
-<p class="own">Your slide cites p122, from an earlier edition.</p>
 <ul>
 <li><span class="pg">P78</span> <em>Colorless green ideas sleep furiously</em> is syntactically well formed but makes no sense; <em>*Furiously sleep ideas green colorless</em> is not well formed.</li>
 <li><span class="pg">P142</span> The sentence is <strong>semantically anomalous</strong>: something cannot be both "without color" and "green."</li>
