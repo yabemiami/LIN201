@@ -1,6 +1,6 @@
 /* Textbook drop-downs.
    A chapter's notes file (textbook/NN-name.js) calls LIN201.textbook({...}) with entries like
-     { slide: 's01', item: 1, pages: 'P1, P16–17', html: '<p>…</p>' }
+     { slide: 's01', item: 1, pages: 'P1, P16 and 17', html: '<p>…</p>' }
    "item" is the bullet's position on that slide, counting from 1.
    The bullet becomes a clickable question that opens its textbook notes.
    Each question gets its own link: chapters/01-intro.html#s01-q1 */
