@@ -21,3 +21,7 @@ Settings → Pages → Deploy from branch → `main` / root. The site then appea
 Needs Python with `python-pptx` and `Pillow`, LibreOffice, and `pdftoppm`.
 Render each deck to PDF (`soffice --headless --convert-to pdf`), then run `tools/make.sh <decks_dir> <pdf_dir> .`.
 Rebuilding overwrites `chapters/`, so make hand edits only after the final conversion.
+
+## Textbook drop-downs
+
+`textbook/NN-name.js` holds textbook notes for a chapter's slides (page numbers as PXX). Each note turns a bullet on a slide into a clickable question that opens its notes, with its own link, e.g. `chapters/01-intro.html#s01-q1`. See `assets/js/textbook.js` for the format.

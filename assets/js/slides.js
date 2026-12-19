@@ -12,7 +12,8 @@
     const a = tocLinks.get(slides[current].id); if (a) a.classList.add('active');
     if (bar) bar.style.width = ((current + 1) / slides.length * 100) + '%';
     if (scroll && !document.body.classList.contains('present')) slides[current].scrollIntoView({ block: 'start' });
-    history.replaceState(null, '', '#' + slides[current].id);
+    const h = location.hash.slice(1), el = h && document.getElementById(h);
+    if (!(el && slides[current].contains(el))) history.replaceState(null, '', '#' + slides[current].id);
   }
 
   // Track the slide in view while scrolling.
@@ -66,14 +67,15 @@
 
   // Activity hook: activities/*.js call LIN201.activity('02-morphology-s05', el => {...})
   // to fill the hidden slot under that slide.
-  window.LIN201 = {
+  window.LIN201 = Object.assign(window.LIN201 || {}, {
     activity(id, build) {
       const slot = document.querySelector(`.activity-slot[data-activity="${id}"]`);
       if (!slot) { console.warn('No slot for activity', id); return; }
       slot.hidden = false; build(slot);
     }
-  };
+  });
 
-  const start = slides.findIndex(s => '#' + s.id === location.hash);
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  const start = target ? slides.indexOf(target.closest('section.slide')) : -1;
   setCurrent(start < 0 ? 0 : start, start >= 0);
 })();

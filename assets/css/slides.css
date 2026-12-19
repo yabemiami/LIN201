@@ -127,3 +127,18 @@ details.slide-text{margin-top:12px;font-size:.92em;color:var(--muted)}
 details.slide-text summary{cursor:pointer;font-weight:600}
 details.slide-text[open]{color:var(--ink)}
 @media (min-width:901px){#menu{display:none}}
+
+/* textbook drop-downs on slide questions */
+ul.body li.has-textbook::before{top:0}
+details.textbook summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+details.textbook summary::-webkit-details-marker{display:none}
+details.textbook summary .q{text-decoration:underline dotted var(--blue);text-underline-offset:4px}
+details.textbook summary .tb-pages{font-size:.78em;color:var(--blue);border:1px solid #c9d6ee;background:#f3f6fb;border-radius:999px;padding:0 9px;white-space:nowrap}
+details.textbook summary .tb-pages::before{content:"▸ ";}
+details.textbook[open] summary .tb-pages::before{content:"▾ ";}
+details.textbook summary:hover .q{color:var(--blue)}
+.tb-body{margin:8px 0 6px;padding:10px 14px;border-left:4px solid var(--blue);background:#f7f9fd;border-radius:0 8px 8px 0;font-size:.92em}
+.tb-body p{margin:.35em 0}.tb-body ul{margin:.3em 0;padding-left:1.2em}
+.tb-body .pg{font-weight:700;color:var(--blue)}
+.tb-body .tb-link{font-size:.85em;color:var(--muted);margin-top:.6em}
+body.present details.textbook summary .tb-pages{font-size:.6em}

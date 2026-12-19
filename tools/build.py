@@ -21,6 +21,7 @@ for i, (slug, no, title, toc) in enumerate(chs):
     if prev: pager += f'<a class="prev" href="{prev[0]}.html"><small>← Chapter {prev[1]}</small>{esc(prev[2])}</a>'
     if nxt: pager += f'<a class="next" href="{nxt[0]}.html"><small>Chapter {nxt[1]} →</small>{esc(nxt[2])}</a>'
     pager += '</nav>'
+    tb_script = f'\n<script src="../textbook/{slug}.js"></script>' if os.path.exists(f'{site}/textbook/{slug}.js') else ''
     page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -52,6 +53,7 @@ for i, (slug, no, title, toc) in enumerate(chs):
 </main>
 </div>
 <div class="present-hint">← → to move · Esc to exit</div>
+<script src="../assets/js/textbook.js"></script>{tb_script}
 <script src="../assets/js/slides.js"></script>
 <!-- Interactive activities for this chapter load here, e.g. <script src="../activities/{slug}.js"></script> -->
 </body>
