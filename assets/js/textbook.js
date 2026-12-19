@@ -2,6 +2,8 @@
    A chapter's notes file (textbook/NN-name.js) calls LIN201.textbook({...}) with entries like
      { slide: 's01', item: 1, pages: 'P1, P16 and 17', html: '<p>…</p>' }
    "item" is the bullet's position on that slide, counting from 1.
+   For a picture slide with no usable bullet, give label: '…' instead of item;
+   the question is then added under the slide (link: #sNN-tb).
    Optional web: [{ title, url, source, note }] adds a "Beyond the textbook" list (https links only).
    The bullet becomes a clickable question that opens its textbook notes.
    Each question gets its own link: chapters/01-intro.html#s01-q1 */
@@ -11,9 +13,18 @@
     entries.forEach(e => {
       const slide = document.getElementById(e.slide);
       if (!slide) return console.warn('No slide', e.slide);
-      const li = slide.querySelectorAll('ul.body > li')[e.item - 1];
+      let li;
+      if (e.label) {
+        const host = slide.querySelector('.slide-body > .text') || slide.querySelector('.slide-body') || slide;
+        const ul = document.createElement('ul');
+        ul.className = 'body tb-extra';
+        li = document.createElement('li');
+        li.className = 'b l0';
+        li.innerHTML = e.label;
+        ul.appendChild(li); host.appendChild(ul);
+      } else li = slide.querySelectorAll('ul.body > li')[e.item - 1];
       if (!li) return console.warn('No item', e.slide, e.item);
-      const id = `${e.slide}-q${e.item}`;
+      const id = e.label ? `${e.slide}-tb` : `${e.slide}-q${e.item}`;
       const d = document.createElement('details');
       d.className = 'textbook'; d.id = id;
       const s = document.createElement('summary');
