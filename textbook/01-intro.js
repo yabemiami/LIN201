@@ -226,5 +226,35 @@ LIN201.textbook([
 <p class="own">The book does not name Humboldt; the phrase is the title of Chapter 3.</p>
 <ul>
 <li><span class="pg">P77</span> Sentences are built from finitely many discrete units combined by rules, so languages "make infinite use of finite means," much as a simple rule generates all the even numbers.</li>
-</ul>` }
+</ul>` },
+  { slide: 's14', item: 1, pages: 'P1, P16 and 17', html: `
+<p>Review: <a href="#s01-q1">Slide 1</a>, then the textbook pages P1, P16 and 17.</p>` },
+  { slide: 's14', item: 2, pages: 'P13 and 14', html: `
+<p>Review: <a href="#s01-q2">Slide 1</a>, then the textbook pages P13 and 14.</p>` },
+  { slide: 's14', item: 3, pages: 'P9, P14', html: `
+<p>Review: <a href="#s02-q1">Slide 2</a>, then the textbook pages P9, P14.</p>` },
+  { slide: 's14', item: 4, pages: 'P2, P9', html: `
+<p>Review: <a href="#s02-q1">Slide 2</a>, then the textbook pages P2, P9.</p>` },
+  { slide: 's14', item: 5, pages: 'P14', html: `
+<p>Review: <a href="#s03-q1">Slide 3</a>, <a href="#s07-q2">Slide 7</a>, then the textbook pages P14.</p>` },
+  { slide: 's14', item: 6, pages: 'P3', html: `
+<p>Review: <a href="#s03-q2">Slide 3</a>, <a href="#s03-q3">Slide 3</a>, then the textbook pages P3.</p>` },
+  { slide: 's14', item: 7, pages: 'P6 and 7', html: `
+<p>Review: <a href="#s04-q4">Slide 4</a>, <a href="#s06-q7">Slide 6</a>, then the textbook pages P6 and 7.</p>` },
+  { slide: 's14', item: 8, pages: 'P82 to 84', html: `
+<p>Review: <a href="#s02-q6">Slide 2</a>, <a href="#s05-q9">Slide 5</a>, then the textbook pages P82 to 84.</p>` },
+  { slide: 's14', item: 9, pages: 'P9', html: `
+<p>Review: <a href="#s05-q1">Slide 5</a>, then the textbook pages P9.</p>` },
+  { slide: 's14', item: 10, pages: 'P9 to 12', html: `
+<p>Review: <a href="#s06-q1">Slide 6</a>, <a href="#s06-q2">Slide 6</a>, then the textbook pages P9 to 12.</p>` },
+  { slide: 's14', item: 11, pages: 'P13 and 14', html: `
+<p>Review: <a href="#s07-q5">Slide 7</a>, then the textbook pages P13 and 14.</p>` },
+  { slide: 's14', item: 12, pages: 'P448 to 452', html: `
+<p>Review: <a href="#s08-q1">Slide 8</a>, <a href="#s10-q3">Slide 10</a>, then the textbook pages P448 to 452.</p>` },
+  { slide: 's14', item: 13, pages: 'P449 to 451', html: `
+<p>Review: <a href="#s08-q2">Slide 8</a>, <a href="#s08-q3">Slide 8</a>, then the textbook pages P449 to 451.</p>` },
+  { slide: 's14', item: 14, pages: 'P13, P118 to 121', html: `
+<p>Review: <a href="#s11-q1">Slide 11</a>, then the textbook pages P13, P118 to 121.</p>` },
+  { slide: 's14', item: 15, pages: 'P16 to 18', html: `
+<p>Review: <a href="#s12-q1">Slide 12</a>, <a href="#s12-q5">Slide 12</a>, then the textbook pages P16 to 18.</p>` }
 ]);
