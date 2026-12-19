@@ -142,3 +142,7 @@ details.textbook summary:hover .q{color:var(--blue)}
 .tb-body .pg{font-weight:700;color:var(--blue)}
 .tb-body .tb-link{font-size:.85em;color:var(--muted);margin-top:.6em}
 body.present details.textbook summary .tb-pages{font-size:.6em}
+.tb-body p.own{font-size:.88em;color:var(--muted);font-style:italic;margin-top:0}
+.tb-body ul{list-style:disc}
+.tb-body li{padding-left:0 !important;margin:.3em 0;--indent:0;--lead:0}
+.tb-body li::before{content:none !important}
