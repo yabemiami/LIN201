@@ -146,3 +146,6 @@ body.present details.textbook summary .tb-pages{font-size:.6em}
 .tb-body ul{list-style:disc}
 .tb-body li{padding-left:0 !important;margin:.3em 0;--indent:0;--lead:0}
 .tb-body li::before{content:none !important}
+.tb-body .beyond{margin-top:.7em;padding-top:.5em;border-top:1px dashed #c9d6ee}
+.tb-body .beyond h4{margin:0 0 .2em;font-size:.8em;text-transform:uppercase;letter-spacing:.06em;color:var(--green)}
+.tb-body .beyond .src{color:var(--muted);font-size:.9em}

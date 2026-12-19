@@ -17,7 +17,9 @@ LIN201.textbook([
 <li><span class="pg">P8</span> The summary: knowing the sounds and meanings of words plus "the rules for their combination—the grammar, which accounts for infinitely many possible sentences."</li>
 <li><span class="pg">P9</span> <strong>Descriptive grammar</strong>: phonology, morphology, syntax and semantics, together with the <strong>lexicon</strong>, make up <strong>linguistic competence</strong>.</li>
 </ul>` },
-  { slide: 's02', item: 1, pages: 'P2, P9, P14', html: `
+  { slide: 's02', item: 1, web: [
+    { title: 'Metalinguistic awareness', source: 'Encyclopedia of Bilingual Education, SAGE, 2008', url: 'https://sk.sagepub.com/ency/edvol/embed/bilingual/chpt/metalinguistic-awareness', note: 'defines it as the ability to contemplate language, that is, to think about its structures and rules rather than only use them.' },
+    { title: 'Metalinguistic awareness', source: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Metalinguistic_awareness', note: 'a short general overview.' }], pages: 'P2, P9, P14', html: `
 <p class="own">Your own wording: the book does not use the term <em>metalinguistic awareness</em>. These passages are the closest.</p>
 <ul>
 <li><span class="pg">P2</span> Speakers know their language <strong>unconsciously</strong>: you can produce a sentence with two relative clauses without knowing what a relative clause is.</li>
@@ -113,7 +115,9 @@ LIN201.textbook([
 <li><span class="pg">P83</span> <em>Sue saw the man with the telescope</em> has two meanings because it has two different trees.</li>
 <li><span class="pg">P84</span> The structure of a sentence contributes importantly to its meaning, a point the book develops in Chapter 4.</li>
 </ul>` },
-  { slide: 's06', item: 1, pages: 'P10 to 12', html: `
+  { slide: 's06', item: 1, web: [
+    { title: 'ain\'t', source: 'Merriam-Webster', url: "https://www.merriam-webster.com/dictionary/ain't", note: 'first recorded in 1749 and used by Melville and Alcott; long condemned by usage writers, yet thriving in informal American English. In African American English it can also mean "did not."' },
+    { title: 'When Words Were Worth Fighting Over', source: 'Geoff Nunberg, NPR, 2012', url: 'https://www.npr.org/2012/10/03/162221715/when-words-were-worth-fighting-over', note: 'the 1961 uproar when <em>Webster\'s Third</em> described <em>ain\'t</em> instead of condemning it: prescriptive versus descriptive in real life.' }], pages: 'P10 to 12', html: `
 <p class="own"><em>I ain't</em> is your example; the book uses double negatives and Bishop Lowth.</p>
 <ul>
 <li><span class="pg">P10</span> <strong>Prescriptive grammars</strong> tell people how they <em>should</em> speak. In 1762 Bishop Lowth decided that "two negatives make a positive," although almost everyone then said <em>I don't have none</em>.</li>
@@ -182,7 +186,9 @@ LIN201.textbook([
 <li><span class="pg">P118</span> UG provides the basic design for all languages, and individual languages are variations on that blueprint, like houses with one floor plan but different finishes.</li>
 <li><span class="pg">P118 to 121</span> The points of variation are <strong>parameters</strong> (for example, head-initial English versus head-final Japanese), and children set them very quickly.</li>
 </ul>` },
-  { slide: 's11', item: 3, pages: 'P13, P118', html: `
+  { slide: 's11', item: 3, web: [
+    { title: 'Geʽez language: personal independent pronouns', source: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Ge%27ez_language', note: 'the full table of Classical Ethiopic pronouns, showing gender in the 2nd and 3rd persons but not in the 1st.' },
+    { title: 'The Ethiopic language', source: 'Beta maṣāḥǝft, University of Hamburg', url: 'https://www.betamasaheft.uni-hamburg.de/about/language.html', note: 'background on Geʽez as a South Semitic language, still used in the liturgy of the Ethiopian Orthodox Tawahedo Church.' }], pages: 'P13, P118', html: `
 <p class="own">The pronoun tables and the Classical Ethiopic data are your own.</p>
 <ul>
 <li><span class="pg">P13</span> Every learner expects a new language to have universal categories such as nouns and verbs, and ways to negate, ask questions and refer to time.</li>
@@ -218,7 +224,9 @@ LIN201.textbook([
 <li><span class="pg">P78</span> <em>Colorless green ideas sleep furiously</em> is syntactically well formed but makes no sense; <em>*Furiously sleep ideas green colorless</em> is not well formed.</li>
 <li><span class="pg">P142</span> The sentence is <strong>semantically anomalous</strong>: something cannot be both "without color" and "green."</li>
 </ul>` },
-  { slide: 's13', item: 9, pages: 'P75 to 77', html: `
+  { slide: 's13', item: 9, web: [
+    { title: 'Wilhelm von Humboldt', source: 'Stanford Encyclopedia of Philosophy', url: 'https://plato.stanford.edu/entries/wilhelm-humboldt/', note: 'Section 7, "Humboldtian and Cartesian Linguistics": language as activity (<em>energeia</em>) rather than product, and why Chomsky named Humboldt as a precursor.' },
+    { title: 'Wilhelm von Humboldt', source: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Wilhelm_von_Humboldt', note: 'notes that Chomsky often quotes Humboldt\'s description of language as a system that "makes infinite use of finite means."' }], pages: 'P75 to 77', html: `
 <p class="own">The book does not name Humboldt; the phrase is the title of Chapter 3.</p>
 <ul>
 <li><span class="pg">P77</span> Sentences are built from finitely many discrete units combined by rules, so languages "make infinite use of finite means," much as a simple rule generates all the even numbers.</li>
